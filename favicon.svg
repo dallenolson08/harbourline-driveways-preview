@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Harbourline Driveways">
+  <rect width="64" height="64" fill="#141414"/>
+  <path d="M8 42c10-10 18-14 24-14s14 4 24 14v8H8V42z" fill="#2a2a2a"/>
+  <path d="M30 16h4v32h-4z" fill="#F5C518"/>
+  <path d="M31.2 20h1.6v5h-1.6zm0 9h1.6v5h-1.6zm0 9h1.6v5h-1.6z" fill="#141414"/>
+</svg>
